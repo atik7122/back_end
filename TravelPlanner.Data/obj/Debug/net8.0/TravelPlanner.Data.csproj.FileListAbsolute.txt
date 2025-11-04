@@ -1,0 +1,14 @@
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\bin\Debug\net8.0\TravelPlanner.Data.deps.json
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\bin\Debug\net8.0\TravelPlanner.Data.runtimeconfig.json
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\bin\Debug\net8.0\TravelPlanner.Data.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\bin\Debug\net8.0\TravelPlanner.Data.pdb
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.csproj.AssemblyReference.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.GeneratedMSBuildEditorConfig.editorconfig
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.AssemblyInfoInputs.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.AssemblyInfo.cs
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.csproj.CoreCompileInputs.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\refint\TravelPlanner.Data.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.pdb
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\TravelPlanner.Data.genruntimeconfig.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Data\obj\Debug\net8.0\ref\TravelPlanner.Data.dll
