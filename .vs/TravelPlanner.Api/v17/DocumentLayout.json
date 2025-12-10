@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\koshin\\Project\\TravelPlanner.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.api\\controllers\\destinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|solutionrelative:travelplanner.api\\controllers\\destinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|solutionrelative:travelplanner.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|solutionrelative:travelplanner.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|solutionrelative:travelplanner.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BCB730E-BBC8-4CE4-9C7A-D54CD087F092}|TravelPlanner.Business\\TravelPlanner.Business.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BCB730E-BBC8-4CE4-9C7A-D54CD087F092}|TravelPlanner.Business\\TravelPlanner.Business.csproj|solutionrelative:travelplanner.business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64DB5DCA-E3C7-4E5D-B151-560E841C5A3F}|TravelPlanner.Api\\TravelPlanner.Api.csproj|solutionrelative:travelplanner.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD8BF7B-2E99-4187-9F42-BF19CACEEA9B}|TravelPlanner.Data\\TravelPlanner.Data.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD8BF7B-2E99-4187-9F42-BF19CACEEA9B}|TravelPlanner.Data\\TravelPlanner.Data.csproj|solutionrelative:travelplanner.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD8BF7B-2E99-4187-9F42-BF19CACEEA9B}|TravelPlanner.Data\\TravelPlanner.Data.csproj|g:\\koshin\\project\\travelplanner.api\\travelplanner.data\\travelplannerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD8BF7B-2E99-4187-9F42-BF19CACEEA9B}|TravelPlanner.Data\\TravelPlanner.Data.csproj|solutionrelative:travelplanner.data\\travelplannerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DestinationsController.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Controllers\\DestinationsController.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Api\\Controllers\\DestinationsController.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Controllers\\DestinationsController.cs",
+              "RelativeToolTip": "TravelPlanner.Api\\Controllers\\DestinationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:22:28.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TravelPlanner.Api\\Properties\\launchSettings.json",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TravelPlanner.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvyMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T17:12:58.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Api\\Program.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Program.cs",
+              "RelativeToolTip": "TravelPlanner.Api\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:55:05.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TravelPlanner.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:51:23.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Business\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Business\\Services\\AuthService.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Business\\Services\\AuthService.cs",
+              "RelativeToolTip": "TravelPlanner.Business\\Services\\AuthService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:49:15.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "TravelPlanner.Api\\appsettings.json",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Api\\appsettings.json",
+              "RelativeToolTip": "TravelPlanner.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T16:14:20.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Data\\Entities\\User.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Data\\Entities\\User.cs",
+              "RelativeToolTip": "TravelPlanner.Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:35:26.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TravelPlannerDbContext.cs",
+              "DocumentMoniker": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Data\\TravelPlannerDbContext.cs",
+              "RelativeDocumentMoniker": "TravelPlanner.Data\\TravelPlannerDbContext.cs",
+              "ToolTip": "G:\\koshin\\Project\\TravelPlanner.Api\\TravelPlanner.Data\\TravelPlannerDbContext.cs",
+              "RelativeToolTip": "TravelPlanner.Data\\TravelPlannerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:55:26.982Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

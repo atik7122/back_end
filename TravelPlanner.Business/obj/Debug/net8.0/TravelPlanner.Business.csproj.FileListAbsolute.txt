@@ -1,0 +1,15 @@
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\bin\Debug\net8.0\TravelPlanner.Business.deps.json
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\bin\Debug\net8.0\TravelPlanner.Business.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\bin\Debug\net8.0\TravelPlanner.Business.pdb
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\bin\Debug\net8.0\TravelPlanner.Data.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\bin\Debug\net8.0\TravelPlanner.Data.pdb
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.csproj.AssemblyReference.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.GeneratedMSBuildEditorConfig.editorconfig
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.AssemblyInfoInputs.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.AssemblyInfo.cs
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.csproj.CoreCompileInputs.cache
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPl.53C1B914.Up2Date
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\refint\TravelPlanner.Business.dll
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\TravelPlanner.Business.pdb
+G:\koshin\Project\TravelPlanner.Api\TravelPlanner.Business\obj\Debug\net8.0\ref\TravelPlanner.Business.dll
